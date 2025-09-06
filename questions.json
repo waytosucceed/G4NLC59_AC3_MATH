@@ -1,0 +1,92 @@
+[
+  {
+    "questionNo": "Q1",
+    "question": "What type of symmetry does this diagram show?<br><img width='30%' src='./question/24.png'>",
+    "options": ["Reflection", "Translation", "Rotational", "No symmetry"],
+    "correct": 3
+  },
+  {
+    "questionNo": "Q2",
+    "question": "What type of symmetry does this diagram show?<br><img width='30%' src='./question/25.png'>",
+    "options": ["Reflection", "Translation", "Rotational", "No symmetry"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q3",
+    "question": "What type of symmetry does this diagram show?<br><img width='30%' src='./question/26.png'>",
+    "options": ["Reflection", "Translation", "Rotational", "A and C both"],
+    "correct": 3
+  },
+  {
+    "questionNo": "Q4",
+    "question": "What type of symmetry does this diagram show?<br><img width='30%' src='./question/27.png'>",
+    "options": ["Reflection", "Translation", "Rotational", "No symmetry"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q5",
+    "question": "What type of symmetry does this diagram show?<br><img width='30%' src='./question/28.png'>",
+    "options": ["Reflection", "Translation", "Rotational", "No symmetry"],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q6",
+    "question": "Which letter has diagonal reflection symmetry?",
+    "options": ["X", "T", "L", "H"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q7",
+    "question": "Which letter has horizontal reflection symmetry?",
+    "options": ["E", "H", "C", "Z"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q8",
+    "question": "Which digit has both horizontal and vertical symmetry?",
+    "options": ["0", "2", "3", "5"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q9",
+    "question": "Find the odd one:",
+    "options": ["29.png", "30.png", "31.png", "32.png"],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q10",
+    "question": "Which picture shows reflection symmetry?",
+    "options": ["33.png", "34.png", "35.png", "36.png"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q11",
+    "question": "Which pictures show translation symmetry?",
+    "options": ["37.png", "38.png", "39.png", "40.png"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q12",
+    "question": "Which pictures show rotational symmetry?",
+    "options": ["41.png", "42.png", "43.png", "44.png"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q13",
+    "question": "Reflecting symmetry means:",
+    "options": ["Turning a shape", "Sliding a shape", "Mirroring a shape", "Shrinking a shape"],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q14",
+    "question": "Translation symmetry means:",
+    "options": ["Moving shape without turning", "Rotating shape", "Breaking shape", "Flipping upside down"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q15",
+    "question": "Rotational symmetry means:",
+    "options": ["Shape looks same after turning", "Shape looks same only in mirror", "Shape becomes bigger", "Shape moves without turning"],
+    "correct": 0
+  }
+]
